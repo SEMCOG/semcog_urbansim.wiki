@@ -1,6 +1,6 @@
 Welcome to the semcog_urbansim wiki!
 
-This Wiki provides essential information on SEMCOG implementation of the UrbanSim model. 
+This wiki provides essential information on SEMCOG's implementation of the UrbanSim model.
 
-Here's wiki page about the input data used in 2055 SEMCOG model.
-[SEMCOG 2055 Model Input Wiki](https://semcog.github.io/semcog_urbansim/)
+For documentation of the input data used in SEMCOG's 2055 model, see the [SEMCOG 2055 Model Input Wiki]https://semcog.github.io/semcog_urbansim/).
+
